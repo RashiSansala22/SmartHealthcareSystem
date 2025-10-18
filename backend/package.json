@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "type": "module",
-  "main": "index.js",
+  "main": "src server.ts",
   "scripts": {
-    "dev": "node --loader ts-node/esm --experimental-specifier-resolution=node src/server.mts",
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "test": "jest --runInBand --detectOpenHandles"
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "test": "jest --detectOpenHandles --forceExit"
   },
   "keywords": [],
   "author": "",
